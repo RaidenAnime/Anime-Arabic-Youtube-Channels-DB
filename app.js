@@ -26,7 +26,7 @@ const channelsData = [
   { name: "AI Show", year_start: 2014, url: "https://www.youtube.com/@AiSHOWoo", status: "مستمرة", image: "images/AI Show.jpg" },
   { name: "Fahad Storm", year_start: 2020, url: "https://www.youtube.com/@fahadstorm", status: "مستمرة", notes: "انميات الطفولة", image: "images/Fahad Storm.jpg" },
   { name: "Anas Alhajj", year_start: 2021, url: "https://www.youtube.com/@anasalhajj", status: "مستمرة", image: "images/Anas Alhajj.jpg" },
-  { name: "CUJO كوجو", year_start: 2025, url: "https://www.youtube.com/@Cu9jo", status: "مستمرة", notes: "Man effect على خفيف", image: "images/CUJO كوجو.jpg" },
+  { name: "CUJO كوجو", year_start: 2025, url: "https://www.youtube.com/@Cu9jo", status: "مستمرة", image: "images/CUJO كوجو.jpg" },
   { name: "A BOARD", year_start: 2017, url: "https://www.youtube.com/@A_Raiba", status: "مستمرة", image: "images/A BOARD.jpg" },
   { name: "Ida Sama", year_start: 2020, url: "https://www.youtube.com/@idasama1046", status: "مستمرة", image: "images/ida sama.jpg" },
   { name: "kead - كيد", year_start: 2023, url: "https://www.youtube.com/@kead7", status: "مستمرة", image: "images/kead - كيد.jpg" },
