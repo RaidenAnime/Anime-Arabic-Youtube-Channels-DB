@@ -66,7 +66,7 @@ const channelsData = [
   { name: "Omar Ahmed", year_start: 2019, year_end: 2024, url: "https://www.youtube.com/@oaeg10/videos", status: "متوقفة", notes: "شبه متوقفة مع كم فيديو كل سنة", image: "images/Omar Ahmed.jpg" },
   { name: "Eighty Planet", year_start: 2017, year_end: 2022, url: "https://youtube.com/@eightyplanet", status: "متوقفة", image: "images/Eighty Planet.jpg" },
   { name: "XD-Ban", year_start: 2022, year_end: 2025, url: "https://youtube.com/@xd-ban", status: "متوقفة", notes: "Ro3b effect", image: "images/XD-Ban.jpg" },
-  { name: "سورا تشان", year_start: 2017, year_end: 2025, url: "https://www.youtube.com/@so_pasn", status: "مستمرة", notes: "عنصر نسائي", image: "images/سورا تشان.jpg" },
+  { name: "سورا تشان", year_start: 2017, year_end: 2025, url: "https://www.youtube.com/@so_pasn", status: "متوقفة", notes: "عنصر نسائي", image: "images/سورا تشان.jpg" },
 
   // Deleted Channels
   { name: "Ro3b", year_start: 2019, year_end: 2023, url: "https://www.youtube.com/channel/UCYpC0nU_Ol24jcFCohVU-Tw", status: "محذوفة", notes: "190K مشترك - القناة محذوفة", image: "images/Ro3b.jpg" },
