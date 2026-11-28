@@ -33,6 +33,10 @@ const channelsData = [
   { name: "سرداب | SARDAB", year_start: 2023, url: "https://www.youtube.com/@svrdvb", status: "مستمرة", image: "images/السرداب.jpg" },
   { name: "Bon Sekai", year_start: 2025, url: "https://www.youtube.com/@BonSekai", status: "مستمرة", notes: "عنصر نسائي", image: "images/Bon Sekai.jpg" },
   { name: "EGY otaku", year_start: 2016, url: "https://www.youtube.com/@egyotaku11", status: "مستمرة", notes: "من اعلى قنوات الانمي في عدد المشتركين", image: "images/egyotaku.jpg" },
+  { name: "evil9", year_start: 2018, url: "https://www.youtube.com/@evil9", status: "متوقفة", image: "images/evil9.jpg" },
+  { name: "Mohammed GX", year_start: 2020, url: "https://www.youtube.com/@m.gx.19", status: "متوقفة", image: "images/Mohammed GX.jpg" },
+  { name: "انمي مع لين", year_start: 2025, url: "https://www.youtube.com/@itzme.leen.", status: "متوقفة", image: "images/انمي مع لين.jpg" },
+
 
 
   // Stopped Channels
@@ -67,6 +71,18 @@ const channelsData = [
   { name: "XD-Ban", year_start: 2022, year_end: 2025, url: "https://youtube.com/@xd-ban", status: "متوقفة", notes: "Ro3b effect", image: "images/XD-Ban.jpg" },
   { name: "سورا تشان", year_start: 2017, year_end: 2025, url: "https://www.youtube.com/@so_pasn", status: "متوقفة", notes: "عنصر نسائي", image: "images/سورا تشان.jpg" },
   { name: "AtyG", year_start: 2024, year_end: 2025, url: "https://youtube.com/@atyganime", status: "متوقفة", notes: "Ro3b effect", image: "images/AtyG.jpg" },
+  { name: "التوانسة إلي يحبوا الأنمي", year_start: 2013, year_end: 2021, url: "https://www.youtube.com/@animetn2010", status: "متوقفة", image: "images/التوانسة إلي يحبوا الأنمي.jpg" },
+  { name: "OtakuTime", year_start: 2014, year_end: 2017, url: "https://www.youtube.com/@otakuTime", status: "متوقفة", image: "images/OtakuTime.jpg" },
+  { name: "عرب اوتاكو", year_start: 2013, year_end: 2016, url: "https://www.youtube.com/@faisal659", status: "متوقفة", notes: "هذه قناته الثانية و فيها كل روابطه", image: "images/عرب اوتاكو.jpg" },
+  { name: "Akihabara Station", year_start: 2015, year_end: 2024, url: "https://www.youtube.com/@akihabarastation", status: "متوقفة", image: "images/Akihabara Station.jpg" },
+  { name: "xhisoka kun", year_start: 2014, year_end: 2019, url: "https://www.youtube.com/@xhisoka111", status: "متوقفة", notes: "مختصة في ون بيس", image: "images/xhisoka kun.jpg" },
+  { name: "Faisal San", year_start: 2014, year_end: 2019, url: "https://www.youtube.com/@xFaisal6", status: "متوقفة", image: "images/Faisal San.jpg" },
+  { name: "RAY 7", year_start: 2016, year_end: 2025, url: "https://www.youtube.com/@ray7r", status: "متوقفة", image: "images/RAY 7.jpg" },
+  { name: "D RafteL", year_start: 2014, year_end: 2020, url: "https://www.youtube.com/@DRafteLCHANNEL", status: "متوقفة", image: "images/D RafteL.jpg" },
+  { name: "SolidTariq", year_start: 2014, year_end: 2016, url: "https://www.youtube.com/@SoliidTariq", status: "متوقفة", notes: "مختصة في ون بيس", image: "images/SolidTariq.jpg" },
+  { name: "Kunai ENT", year_start: 2013, year_end: 2016, url: "https://www.youtube.com/@KunaiENT", status: "متوقفة", image: "images/Kunai ENT.jpg" },
+  
+  
 
 
   // Deleted Channels
