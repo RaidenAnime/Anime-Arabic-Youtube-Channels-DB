@@ -83,7 +83,7 @@ const channelsData = [
   { name: "Kunai ENT", year_start: 2013, year_end: 2016, url: "https://www.youtube.com/@KunaiENT", status: "متوقفة", image: "images/Kunai ENT.jpg" },
   { name: "Caesar القيصر", year_start: 2020, year_end: 2023, url: "https://www.youtube.com/@caesar564", status: "متوقفة", image: "images/Caesar القيصر.jpg" },
   
-  
+
 
 
   // Deleted Channels
