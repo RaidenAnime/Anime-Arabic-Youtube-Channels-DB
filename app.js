@@ -29,6 +29,12 @@ const channelsData = [
   { name: "Fahad Storm", year_start: 2020, url: "https://www.youtube.com/@fahadstorm", status: "مستمرة", notes: "انميات الطفولة", image: "images/Fahad Storm.jpg" },
   { name: "Anas Alhajj", year_start: 2021, url: "https://www.youtube.com/@anasalhajj", status: "مستمرة", image: "images/Anas Alhajj.jpg" },
   { name: "CUJO كوجو", year_start: 2025, url: "https://www.youtube.com/@Cu9jo", status: "مستمرة", notes: "Man effect على خفيف", image: "images/CUJO كوجو.jpg" },
+  { name: "A BOARD", year_start: 2017, url: "https://www.youtube.com/@A_Raiba", status: "مستمرة", image: "images/A BOARD.jpg" },
+  { name: "Ida Sama", year_start: 2020, url: "https://www.youtube.com/@idasama1046", status: "مستمرة", image: "images/ida sama.jpg" },
+  { name: "kead - كيد", year_start: 2023, url: "https://www.youtube.com/@kead7", status: "مستمرة", image: "images/kead - كيد.jpg" },
+  { name: "سرداب | SARDAB", year_start: 2025, url: "https://www.youtube.com/@svrdvb", status: "مستمرة", image: "images/السرداب.jpg" },
+  { name: "Bon Sekai", year_start: 2025, url: "https://www.youtube.com/@BonSekai", status: "مستمرة", notes: "عنصر نسائي", image: "images/Bon Sekai.jpg" },
+  { name: "EGY otaku", year_start: 2016, url: "https://www.youtube.com/@egyotaku11", status: "مستمرة", notes: "من اعلى قنوات الانمي في عدد المشتركين", image: "images/egyotaku.jpg" },
 
 
   // Stopped Channels
@@ -60,6 +66,7 @@ const channelsData = [
   { name: "Omar Ahmed", year_start: 2019, year_end: 2024, url: "https://www.youtube.com/@oaeg10/videos", status: "متوقفة", notes: "شبه متوقفة مع كم فيديو كل سنة", image: "images/Omar Ahmed.jpg" },
   { name: "Eighty Planet", year_start: 2017, year_end: 2022, url: "https://youtube.com/@eightyplanet", status: "متوقفة", image: "images/Eighty Planet.jpg" },
   { name: "XD-Ban", year_start: 2022, year_end: 2025, url: "https://youtube.com/@xd-ban", status: "متوقفة", notes: "Ro3b effect", image: "images/XD-Ban.jpg" },
+  { name: "سورا تشان", year_start: 2017, year_end: 2025, url: "https://www.youtube.com/@so_pasn", status: "مستمرة", notes: "عنصر نسائي", image: "images/سورا تشان.jpg" },
 
   // Deleted Channels
   { name: "Ro3b", year_start: 2019, year_end: 2023, url: "https://www.youtube.com/channel/UCYpC0nU_Ol24jcFCohVU-Tw", status: "محذوفة", notes: "190K مشترك - القناة محذوفة", image: "images/Ro3b.jpg" },
