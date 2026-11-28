@@ -81,6 +81,7 @@ const channelsData = [
   { name: "D RafteL", year_start: 2014, year_end: 2020, url: "https://www.youtube.com/@DRafteLCHANNEL", status: "متوقفة", image: "images/D RafteL.jpg" },
   { name: "SolidTariq", year_start: 2014, year_end: 2016, url: "https://www.youtube.com/@SoliidTariq", status: "متوقفة", notes: "مختصة في ون بيس", image: "images/SolidTariq.jpg" },
   { name: "Kunai ENT", year_start: 2013, year_end: 2016, url: "https://www.youtube.com/@KunaiENT", status: "متوقفة", image: "images/Kunai ENT.jpg" },
+  { name: "Caesar القيصر", year_start: 2020, year_end: 2023, url: "https://www.youtube.com/@caesar564", status: "متوقفة", image: "images/Caesar القيصر.jpg" },
   
   
 
