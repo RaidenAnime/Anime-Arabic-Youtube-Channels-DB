@@ -32,7 +32,7 @@ const channelsData = [
   { name: "A BOARD", year_start: 2017, url: "https://www.youtube.com/@A_Raiba", status: "مستمرة", image: "images/A BOARD.jpg" },
   { name: "Ida Sama", year_start: 2020, url: "https://www.youtube.com/@idasama1046", status: "مستمرة", image: "images/ida sama.jpg" },
   { name: "kead - كيد", year_start: 2023, url: "https://www.youtube.com/@kead7", status: "مستمرة", image: "images/kead - كيد.jpg" },
-  { name: "سرداب | SARDAB", year_start: 2025, url: "https://www.youtube.com/@svrdvb", status: "مستمرة", image: "images/السرداب.jpg" },
+  { name: "سرداب | SARDAB", year_start: 2023, url: "https://www.youtube.com/@svrdvb", status: "مستمرة", image: "images/السرداب.jpg" },
   { name: "Bon Sekai", year_start: 2025, url: "https://www.youtube.com/@BonSekai", status: "مستمرة", notes: "عنصر نسائي", image: "images/Bon Sekai.jpg" },
   { name: "EGY otaku", year_start: 2016, url: "https://www.youtube.com/@egyotaku11", status: "مستمرة", notes: "من اعلى قنوات الانمي في عدد المشتركين", image: "images/egyotaku.jpg" },
 
