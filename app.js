@@ -22,7 +22,7 @@ const channelsData = [
   { name: "EriiTo", year_start: 2016, url: "https://youtube.com/@eriito", status: "مستمرة", image: "images/EriiTo.jpg" },
   { name: "Azam Senpai", year_start: 2023, url: "https://youtube.com/@azamsenpai", status: "مستمرة", image: "images/Azam Senpai.jpg" },
   { name: "Raiden Anime", year_start: 2025, url: "https://www.youtube.com/@Raiden_Anime", status: "مستمرة", notes: "الافضل", image: "images/Raiden Anime.jpg" },
-  { name: "Planet B-612", year_start: 2015, url: "https://www.youtube.com/@PlanetB612", status: "مستمرة", notes: "مؤسس الحنكة", image: "images/Planet B-612.jpg" },
+  { name: "Planet B-612", year_start: 2015, url: "https://www.youtube.com/@PlanetB612", status: "مستمرة", image: "images/Planet B-612.jpg" },
   { name: "AI Show", year_start: 2014, url: "https://www.youtube.com/@AiSHOWoo", status: "مستمرة", image: "images/AI Show.jpg" },
   { name: "Fahad Storm", year_start: 2020, url: "https://www.youtube.com/@fahadstorm", status: "مستمرة", notes: "انميات الطفولة", image: "images/Fahad Storm.jpg" },
   { name: "Anas Alhajj", year_start: 2021, url: "https://www.youtube.com/@anasalhajj", status: "مستمرة", image: "images/Anas Alhajj.jpg" },
