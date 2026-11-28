@@ -12,13 +12,11 @@ const channelsData = [
   { name: "Trafi", year_start: 2018, url: "https://www.youtube.com/@trafi0", status: "مستمرة", image: "images/Trafi.jpg" },
   { name: "Mody", year_start: 2023, url: "https://youtube.com/@imody_777", status: "مستمرة", image: "images/Mody.jpg" },
   { name: "MoazTalks", year_start: 2025, url: "https://youtube.com/@moazfaroukyt", status: "مستمرة", notes: "الفاروق Effect", image: "images/MoazTalks.jpg" },
-  { name: "AtyG", year_start: 2024, url: "https://youtube.com/@atyganime", status: "مستمرة", notes: "Ro3b effect", image: "images/AtyG.jpg" },
   { name: "Mad Critical", year_start: 2022, url: "https://www.youtube.com/@SoulaimaneYuan", status: "مستمرة", notes: "الفاروق Effect", image: "images/Mad Critical.jpg" },
   { name: "Onagy", year_start: 2023, url: "https://youtube.com/@ionagyi", status: "مستمرة", notes: "شرح المانجا بطريقة مرعبة نوعا ما", image: "images/Onagy.jpg" },
   { name: "IVEn", year_start: 2019, url: "https://youtube.com/@djeziri", status: "مستمرة", notes: "فلسفه", image: "images/IVEn.jpg" },
   { name: "Story to be told", year_start: 2022, url: "https://www.youtube.com/@storytobetold99", status: "مستمرة", notes: "تأدية صوتية فاخرة", image: "images/Story to be told.jpg" },
   { name: "Batman", year_start: 2019, url: "https://youtube.com/@battman-extra", status: "مستمرة", image: "images/Batman.jpg" },
-  //{ name: "Kaizen", year_start: 2020, year_end: 2024, url: "https://youtube.com/@kaizennosekai", status: "متوقفة", notes: " الله يرحمه", image: "images/Kaizen.jpg" },
   { name: "Man", year_start: 2021, url: "https://youtube.com/@mann...", status: "مستمرة", image: "images/Man.jpg" },
   { name: "Safah9", year_start: 2015, url: "https://youtube.com/@safah9", status: "مستمرة", image: "images/safah9.jpg" },
   { name: "EriiTo", year_start: 2016, url: "https://youtube.com/@eriito", status: "مستمرة", image: "images/EriiTo.jpg" },
@@ -53,6 +51,7 @@ const channelsData = [
   { name: "Anime Ghost", year_start: 2017, year_end: 2023, url: "https://youtube.com/@son-mohanad", status: "متوقفة", image: "images/Anime Ghost.jpg" },
   { name: "Ultra dragon", year_start: 2017, year_end: 2021, url: "https://youtube.com/@ultradragon", status: "متوقفة", image: "images/Ultra dragon.jpg" },
   { name: "AnimeWave", year_start: 2013, year_end: 2023, url: "https://youtube.com/@animewave", status: "متوقفة", image: "images/AnimeWave.jpg" },
+   //{ name: "Kaizen", year_start: 2020, year_end: 2024, url: "https://youtube.com/@kaizennosekai", status: "متوقفة", notes: " الله يرحمه", image: "images/Kaizen.jpg" },
   { name: "Sparrow", year_start: 2020, year_end: 2023, url: "https://youtube.com/@_sparrow", status: "متوقفة", image: "images/Sparrow.jpg" },
   { name: "RootQuest", year_start: 2016, year_end: 2020, url: "https://youtube.com/@rootquest", status: "متوقفة", image: "images/RootQuest.jpg" },
   { name: "ANIEX SENPAI", year_start: 2017, year_end: 2024, url: "https://youtube.com/@anex", status: "متوقفة", image: "images/ANIEX SENPAI.jpg" },
@@ -67,6 +66,8 @@ const channelsData = [
   { name: "Eighty Planet", year_start: 2017, year_end: 2022, url: "https://youtube.com/@eightyplanet", status: "متوقفة", image: "images/Eighty Planet.jpg" },
   { name: "XD-Ban", year_start: 2022, year_end: 2025, url: "https://youtube.com/@xd-ban", status: "متوقفة", notes: "Ro3b effect", image: "images/XD-Ban.jpg" },
   { name: "سورا تشان", year_start: 2017, year_end: 2025, url: "https://www.youtube.com/@so_pasn", status: "متوقفة", notes: "عنصر نسائي", image: "images/سورا تشان.jpg" },
+  { name: "AtyG", year_start: 2024, year_end: 2025, url: "https://youtube.com/@atyganime", status: "مستمرة", notes: "Ro3b effect", image: "images/AtyG.jpg" },
+
 
   // Deleted Channels
   { name: "Ro3b", year_start: 2019, year_end: 2023, url: "https://www.youtube.com/channel/UCYpC0nU_Ol24jcFCohVU-Tw", status: "محذوفة", notes: "190K مشترك - القناة محذوفة", image: "images/Ro3b.jpg" },
