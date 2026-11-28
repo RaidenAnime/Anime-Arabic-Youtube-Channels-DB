@@ -66,7 +66,7 @@ const channelsData = [
   { name: "Eighty Planet", year_start: 2017, year_end: 2022, url: "https://youtube.com/@eightyplanet", status: "متوقفة", image: "images/Eighty Planet.jpg" },
   { name: "XD-Ban", year_start: 2022, year_end: 2025, url: "https://youtube.com/@xd-ban", status: "متوقفة", notes: "Ro3b effect", image: "images/XD-Ban.jpg" },
   { name: "سورا تشان", year_start: 2017, year_end: 2025, url: "https://www.youtube.com/@so_pasn", status: "متوقفة", notes: "عنصر نسائي", image: "images/سورا تشان.jpg" },
-  { name: "AtyG", year_start: 2024, year_end: 2025, url: "https://youtube.com/@atyganime", status: "مستمرة", notes: "Ro3b effect", image: "images/AtyG.jpg" },
+  { name: "AtyG", year_start: 2024, year_end: 2025, url: "https://youtube.com/@atyganime", status: "متوقفة", notes: "Ro3b effect", image: "images/AtyG.jpg" },
 
 
   // Deleted Channels
