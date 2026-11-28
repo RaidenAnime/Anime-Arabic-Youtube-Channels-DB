@@ -33,9 +33,9 @@ const channelsData = [
   { name: "سرداب | SARDAB", year_start: 2023, url: "https://www.youtube.com/@svrdvb", status: "مستمرة", image: "images/السرداب.jpg" },
   { name: "Bon Sekai", year_start: 2025, url: "https://www.youtube.com/@BonSekai", status: "مستمرة", notes: "عنصر نسائي", image: "images/Bon Sekai.jpg" },
   { name: "EGY otaku", year_start: 2016, url: "https://www.youtube.com/@egyotaku11", status: "مستمرة", notes: "من اعلى قنوات الانمي في عدد المشتركين", image: "images/egyotaku.jpg" },
-  { name: "evil9", year_start: 2018, url: "https://www.youtube.com/@evil9", status: "متوقفة", image: "images/evil9.jpg" },
-  { name: "Mohammed GX", year_start: 2020, url: "https://www.youtube.com/@m.gx.19", status: "متوقفة", image: "images/Mohammed GX.jpg" },
-  { name: "انمي مع لين", year_start: 2025, url: "https://www.youtube.com/@itzme.leen.", status: "متوقفة", image: "images/انمي مع لين.jpg" },
+  { name: "evil9", year_start: 2018, url: "https://www.youtube.com/@evil9", status: "مستمرة", image: "images/evil9.jpg" },
+  { name: "Mohammed GX", year_start: 2020, url: "https://www.youtube.com/@m.gx.19", status: "مستمرة", image: "images/Mohammed GX.jpg" },
+  { name: "انمي مع لين", year_start: 2025, url: "https://www.youtube.com/@itzme.leen.", status: "مستمرة", image: "images/انمي مع لين.jpg" },
 
 
 
